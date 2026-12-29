@@ -259,6 +259,19 @@ body { font-family: var(--body-font-font-family); }
     white-space: nowrap;
   }
 }
+
+/* 往上/往下拉过头时不再露出粉色底：页面底色改成网站的黑，并关闭回弹 */
+html, body { background-color: hsla(var(--black-hsl), 1) !important; overscroll-behavior-y: none; }
+
+/* 背景图固定在原地、不随页面滚动；按整个屏幕铺满（cover），不再因为版面变长被放大 */
+.page-section.has-background { clip-path: inset(0); }
+.page-section.has-background > .section-border > .section-background {
+  position: fixed; top: 0; left: 0; right: auto; bottom: auto;
+  width: 100vw; height: 100vh; height: 100lvh;
+}
+.page-section.has-background > .section-border > .section-background img {
+  width: 100% !important; height: 100% !important; object-fit: cover !important;
+}
 </style>
 <style id="gcd-queer">
 /* 酷儿资源：左目录 + 中间内容 */
