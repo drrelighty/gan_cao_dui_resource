@@ -261,17 +261,20 @@ body { font-family: var(--body-font-font-family); }
 }
 
 /* 往上/往下拉过头时不再露出粉色底：页面底色改成网站的黑，并关闭回弹 */
-html, body { background-color: hsla(var(--black-hsl), 1) !important; overscroll-behavior-y: none; }
+html { background-color: hsla(var(--black-hsl), 1) !important; overscroll-behavior-y: none; }
+body { background-color: transparent !important; overscroll-behavior-y: none; }
 
-/* 背景图固定在原地、不随页面滚动；按整个屏幕铺满（cover），不再因为版面变长被放大 */
-.page-section.has-background { clip-path: inset(0); }
-.page-section.has-background > .section-border > .section-background {
-  position: fixed; top: 0; left: 0; right: auto; bottom: auto;
-  width: 100vw; height: 100vh; height: 100lvh;
+/* 背景图固定在屏幕上、不随页面滚动，按整个窗口铺满（cover）。
+   图画在页面最底层（body::before），不受版面长短和 Squarespace 脚本影响 */
+body::before {
+  content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh;
+  z-index: -1; pointer-events: none;
+  background: url("../static/images/content/v1/6b331ddc1cf04a7c7f517d87/63750a36-0ec3-4ffb-bb9f-9560b5663f6d/pexels-uwe-scharrer-3100112-34258631_format_2500w.jpg") 50% 50% / cover no-repeat;
 }
-.page-section.has-background > .section-border > .section-background img {
-  width: 100% !important; height: 100% !important; object-fit: cover !important;
-}
+@media screen and (max-width: 799px) { body::before { background-image: url("../static/images/content/v1/6b331ddc1cf04a7c7f517d87/63750a36-0ec3-4ffb-bb9f-9560b5663f6d/pexels-uwe-scharrer-3100112-34258631_format_1500w.jpg"); } }
+main .page-section.has-background > .section-border,
+main .page-section.has-background > .section-border > .section-background { background-color: transparent !important; }
+main .page-section.has-background > .section-border > .section-background > img { visibility: hidden !important; }
 </style>
 </head>
 
