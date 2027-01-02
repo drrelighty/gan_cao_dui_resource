@@ -275,6 +275,9 @@ body::before {
 main .page-section.has-background > .section-border,
 main .page-section.has-background > .section-border > .section-background { background-color: transparent !important; }
 main .page-section.has-background > .section-border > .section-background > img { visibility: hidden !important; }
+
+/* 内容框整体上移：顶部留白从 6.6vmax 减到 2.5vmax */
+main .page-section.section-height--medium > .content-wrapper { padding-top: 2.5vmax !important; }
 </style>
 <style id="gcd-nav-en">
 /* 导航：每一项中文下方带英文 */
@@ -294,7 +297,7 @@ body:not(.header--menu-open) .header-nav-item--active > a:not(.header-nav-folder
 #block-387fc82d72f7945d6ab0 .gcd-about, #block-387fc82d72f7945d6ab0 .gcd-about h2, #block-387fc82d72f7945d6ab0 .gcd-about p { color: hsla(var(--white-hsl), 1); }
 .gcd-about { font-family: var(--body-font-font-family); }
 .gcd-about-art { display: block; width: 28%; max-width: 220px; height: auto; margin: 0 0 1.2rem auto; opacity: .92; }
-.gcd-about h2 { font-family: var(--heading-font-font-family); font-weight: 400; font-size: 2rem; line-height: 1.25; margin: 0 0 1.6rem; }
+.gcd-about h2 { font-family: var(--heading-font-font-family); font-weight: 400; font-size: 2rem; line-height: 1.25; margin: 0 0 1.6rem; text-align: center; }
 .gcd-about h2 .gcd-en { display: block; font-size: 1rem; opacity: .65; margin-top: .3rem; }
 .gcd-about p { font-size: 1rem; line-height: 2.2; margin: 0 0 1.2rem; text-align: justify; text-indent: 2em; }
 @media screen and (max-width: 767px) { .gcd-about-art { width: 45%; } .gcd-about-flowers { width: 28%; } .gcd-about h2 { font-size: 1.6rem; } .gcd-about p { font-size: .95rem; } }
