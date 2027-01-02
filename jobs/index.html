@@ -340,6 +340,9 @@ main .page-section.has-background > .section-border > .section-background > img 
 .gcd-nav-en { font-size: .75em; font-weight: 600; letter-spacing: .03em; opacity: .9; margin-top: .2em; line-height: 1.1; }
 .header-nav-item a { display: inline-block; line-height: 1.2; }
 .header-menu-nav-item-content .gcd-nav-en { font-size: .6em; }
+/* 选中项的横线画在中文下面 */
+body:not(.header--menu-open) .header-nav-item--active > a:not(.header-nav-folder-title) { background-image: none !important; }
+.header-nav-item--active > a .gcd-nav-zh { background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-size: 100% 1px; background-position: 0 100%; padding-bottom: .12em; }
 @media screen and (min-width: 800px) { .header-display-desktop .header-nav .header-nav-item { margin-left: clamp(.7rem, 2vw, 2.2rem); margin-right: clamp(.7rem, 2vw, 2.2rem); } }
 </style>
 <style id="gcd-jobs-menu">
@@ -791,7 +794,7 @@ main .page-section.has-background > .section-border > .section-background > img 
       <a href="../about/" data-animation-role="header-element"><span class="gcd-nav-zh">关于干草堆</span><span class="gcd-nav-en" lang="en">About</span></a>
     </div>
     <div class="header-nav-item header-nav-item--collection">
-      <a href="../page-1/" data-animation-role="header-element"><span class="gcd-nav-zh">干草堆课程推荐</span><span class="gcd-nav-en" lang="en">Courses</span></a>
+      <a href="../page-1/" data-animation-role="header-element"><span class="gcd-nav-zh">课程资源</span><span class="gcd-nav-en" lang="en">Courses</span></a>
     </div>
     <div class="header-nav-item header-nav-item--collection header-nav-item--active">
       <a href="./" data-animation-role="header-element" aria-current="page"><span class="gcd-nav-zh">工作资源</span><span class="gcd-nav-en" lang="en">Jobs</span></a>
@@ -945,7 +948,7 @@ main .page-section.has-background > .section-border > .section-background > img 
       <a href="../about/" data-animation-role="header-element"><span class="gcd-nav-zh">关于干草堆</span><span class="gcd-nav-en" lang="en">About</span></a>
     </div>
     <div class="header-nav-item header-nav-item--collection">
-      <a href="../page-1/" data-animation-role="header-element"><span class="gcd-nav-zh">干草堆课程推荐</span><span class="gcd-nav-en" lang="en">Courses</span></a>
+      <a href="../page-1/" data-animation-role="header-element"><span class="gcd-nav-zh">课程资源</span><span class="gcd-nav-en" lang="en">Courses</span></a>
     </div>
     <div class="header-nav-item header-nav-item--collection header-nav-item--active">
       <a href="./" data-animation-role="header-element" aria-current="page"><span class="gcd-nav-zh">工作资源</span><span class="gcd-nav-en" lang="en">Jobs</span></a>
@@ -1194,7 +1197,7 @@ main .page-section.has-background > .section-border > .section-background > img 
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection">
               <a href="../page-1/">
-                <div class="header-menu-nav-item-content"><span class="gcd-nav-zh">干草堆课程推荐</span><span class="gcd-nav-en" lang="en">Courses</span></div>
+                <div class="header-menu-nav-item-content"><span class="gcd-nav-zh">课程资源</span><span class="gcd-nav-en" lang="en">Courses</span></div>
               </a>
             </div>
             <div class="container header-menu-nav-item header-menu-nav-item--collection header-menu-nav-item--active">
@@ -1501,7 +1504,8 @@ main .page-section.has-background > .section-border > .section-background > img 
 <p class="gcd-jobs-note">信息可能过期，请以官网为准。<span class="gcd-en" lang="en">Information may be out of date — please check the official websites.</span></p>
 <div class="gcd-school-tabs gcd-cat-menu" role="tablist" aria-label="分类 Categories">
 <a href="#public" role="tab" data-school="public"><span class="gcd-school-en">政府与公共机构</span><span class="gcd-school-zh" lang="en">Government &amp; Public Sector</span></a>
-<div class="gcd-cat-group" data-group="arts"><button type="button" class="gcd-cat-toggle" aria-expanded="false" aria-haspopup="true"><span class="gcd-school-en">艺术 <span class="gcd-caret" aria-hidden="true">▾</span></span><span class="gcd-school-zh" lang="en">Arts</span><span class="gcd-cat-current"></span></button><div class="gcd-cat-drop" role="menu"><a href="#education" role="tab" data-school="education"><span class="gcd-school-en">艺术教育 / 教学艺术家</span><span class="gcd-school-zh" lang="en">Arts Education &amp; Teaching Artists</span></a><a href="#museums" role="tab" data-school="museums"><span class="gcd-school-en">博物馆、画廊与艺术行政</span><span class="gcd-school-zh" lang="en">Museums, Galleries &amp; Arts Administration</span></a><a href="#studios" role="tab" data-school="studios"><span class="gcd-school-en">艺术家工作室助理</span><span class="gcd-school-zh" lang="en">Artist Studio Assistants</span></a><a href="#platforms" role="tab" data-school="platforms"><span class="gcd-school-en">写作与表演艺术行业平台</span><span class="gcd-school-zh" lang="en">Writing &amp; Performing Arts Job Boards</span></a><a href="#design" role="tab" data-school="design"><span class="gcd-school-en">设计与建筑</span><span class="gcd-school-zh" lang="en">Design &amp; Architecture</span></a><a href="#fashion" role="tab" data-school="fashion"><span class="gcd-school-en">时尚与服装</span><span class="gcd-school-zh" lang="en">Fashion &amp; Costume</span></a><a href="#media" role="tab" data-school="media"><span class="gcd-school-en">影视、动画与声音</span><span class="gcd-school-zh" lang="en">Film, Animation &amp; Sound</span></a></div></div>
+<div class="gcd-cat-group" data-group="arts"><button type="button" class="gcd-cat-toggle" aria-expanded="false" aria-haspopup="true"><span class="gcd-school-en">艺术 <span class="gcd-caret" aria-hidden="true">▾</span></span><span class="gcd-school-zh" lang="en">Arts</span><span class="gcd-cat-current"></span></button><div class="gcd-cat-drop" role="menu"><a href="#education" role="tab" data-school="education"><span class="gcd-school-en">艺术教育 / 教学艺术家</span><span class="gcd-school-zh" lang="en">Arts Education &amp; Teaching Artists</span></a><a href="#museums" role="tab" data-school="museums"><span class="gcd-school-en">博物馆、画廊与艺术行政</span><span class="gcd-school-zh" lang="en">Museums, Galleries &amp; Arts Administration</span></a><a href="#studios" role="tab" data-school="studios"><span class="gcd-school-en">艺术家工作室助理</span><span class="gcd-school-zh" lang="en">Artist Studio Assistants</span></a><a href="#platforms" role="tab" data-school="platforms"><span class="gcd-school-en">写作与表演艺术行业平台</span><span class="gcd-school-zh" lang="en">Writing &amp; Performing Arts Job Boards</span></a><a href="#design" role="tab" data-school="design"><span class="gcd-school-en">设计与建筑</span><span class="gcd-school-zh" lang="en">Design &amp; Architecture</span></a><a href="#fashion" role="tab" data-school="fashion"><span class="gcd-school-en">时尚与服装</span><span class="gcd-school-zh" lang="en">Fashion &amp; Costume</span></a><a href="#media" role="tab" data-school="media"><span class="gcd-school-en">影视、动画与声音</span><span class="gcd-school-zh" lang="en">Film, Animation &amp; Sound</span></a><a href="#arts-unions" role="tab" data-school="arts-unions"><span class="gcd-school-en">艺术类工会</span><span class="gcd-school-zh" lang="en">Arts &amp; Entertainment Unions</span></a></div></div>
+<div class="gcd-cat-group" data-group="unions"><button type="button" class="gcd-cat-toggle" aria-expanded="false" aria-haspopup="true"><span class="gcd-school-en">工会 <span class="gcd-caret" aria-hidden="true">▾</span></span><span class="gcd-school-zh" lang="en">Unions</span><span class="gcd-cat-current"></span></button><div class="gcd-cat-drop" role="menu"><a href="#union-staff" role="tab" data-school="union-staff"><span class="gcd-school-en">工会职员岗位</span><span class="gcd-school-zh" lang="en">Union Staff Jobs</span></a><a href="#union-trades" role="tab" data-school="union-trades"><span class="gcd-school-en">通过工会进入行业</span><span class="gcd-school-zh" lang="en">Union Pathways &amp; Apprenticeships</span></a></div></div>
 </div>
 <section class="gcd-school" id="public" role="tabpanel">
 <h2>政府与公共机构<span class="gcd-en" lang="en">Government &amp; Public Sector · 5</span></h2>
@@ -1884,6 +1888,155 @@ main .page-section.has-background > .section-border > .section-background > img 
 <p class="gcd-instructor" lang="en">Directory of Chicago creative businesses</p>
 <p class="gcd-desc" lang="en">Find studios, agencies and freelancers</p>
 <p class="gcd-job-links"><a href="https://www.creativedir.com/" target="_blank" rel="noopener">creativedir.com ↗</a></p>
+</article>
+</section>
+<section class="gcd-school" id="union-staff" role="tabpanel">
+<h2>工会职员岗位<span class="gcd-en" lang="en">Union Staff Jobs · 11</span></h2>
+<article class="gcd-course gcd-job">
+<h4 lang="en">Union Jobs Clearinghouse – Illinois</h4>
+<p class="gcd-instructor" lang="en">Job board for union staff positions</p>
+<p class="gcd-desc" lang="en">Organizer, staff representative, communications, research, legal and other union staff jobs</p>
+<p class="gcd-job-tip">许多工会没有自己的招聘页，职位统一发布在这里，可按州筛选。</p>
+<p class="gcd-job-links"><a href="https://unionjobs.com/location/state/Illinois" target="_blank" rel="noopener">Illinois listings ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">Chicago Teachers Union (CTU Local 1)</h4>
+<p class="gcd-instructor" lang="en">Teachers union</p>
+<p class="gcd-desc" lang="en">Organizer, grievance field representative, communications and other staff roles</p>
+<p class="gcd-job-links"><a href="https://www.ctulocal1.org/posts/tag/ctu-job-posting/" target="_blank" rel="noopener">CTU job postings ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">SEIU Local 73</h4>
+<p class="gcd-instructor" lang="en">Public-sector and service workers union</p>
+<p class="gcd-desc" lang="en">Field organizer, arbitration, legal and other staff roles</p>
+<p class="gcd-job-tip">简历和求职信发送至上方邮箱。</p>
+<p class="gcd-job-contact"><a href="mailto:careers@seiu73.org">careers@seiu73.org</a></p>
+<p class="gcd-job-links"><a href="https://seiu73.org/about/local-73-careers/" target="_blank" rel="noopener">Careers at SEIU Local 73 ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">SEIU Healthcare Illinois &amp; Indiana</h4>
+<p class="gcd-instructor" lang="en">Healthcare and child care workers union</p>
+<p class="gcd-desc" lang="en">Organizer and other staff positions</p>
+<p class="gcd-job-tip">官网附在线申请表。</p>
+<p class="gcd-job-links"><a href="https://seiuhcilin.org/resources/careers/" target="_blank" rel="noopener">Careers ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">UNITE HERE Local 1</h4>
+<p class="gcd-instructor" lang="en">Hospitality workers union</p>
+<p class="gcd-desc" lang="en">Organizer, campaign researcher, labor organizing apprenticeship</p>
+<p class="gcd-job-tip">劳工组织学徒项目适合没有组织经验的人入门。</p>
+<p class="gcd-job-links"><a href="https://www.unitehere1.org/organizer/" target="_blank" rel="noopener">Organizer ↗</a><a href="https://www.unitehere1.org/researcher/" target="_blank" rel="noopener">Campaign Researcher ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">Chicago Federation of Labor</h4>
+<p class="gcd-instructor" lang="en">Regional labor federation (AFL-CIO)</p>
+<p class="gcd-desc" lang="en">Staff positions at the CFL and its Workforce &amp; Community Initiative</p>
+<p class="gcd-job-contact"><a href="mailto:apply@chicagolabor.org">apply@chicagolabor.org</a></p>
+<p class="gcd-job-links"><a href="https://chicagolabor.org/" target="_blank" rel="noopener">chicagolabor.org ↗</a><a href="https://cflinitiative.org/about/join-our-team/" target="_blank" rel="noopener">CFL Initiative – Join Our Team ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">Teamsters Local 700</h4>
+<p class="gcd-instructor" lang="en">Public and private sector workers union</p>
+<p class="gcd-desc" lang="en">Union employment</p>
+<p class="gcd-job-links"><a href="https://teamsterslocal700.com/index.cfm?HomeID=867497&amp;page=Employment&amp;zone=%2Funionactive%2Fview_article.cfm" target="_blank" rel="noopener">Employment ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">AFSCME Council 31</h4>
+<p class="gcd-instructor" lang="en">Public employees union</p>
+<p class="gcd-desc" lang="en">Staff representative and other staff roles</p>
+<p class="gcd-job-tip">没有单独的招聘页，职位发布在 Union Jobs Clearinghouse。</p>
+<p class="gcd-job-links"><a href="https://afscme31.org/" target="_blank" rel="noopener">afscme31.org ↗</a><a href="https://unionjobs.com/location/state/Illinois" target="_blank" rel="noopener">Union Jobs Clearinghouse ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">Workers United – Chicago &amp; Midwest Regional Joint Board</h4>
+<p class="gcd-instructor" lang="en">Union (SEIU affiliate)</p>
+<p class="gcd-desc" lang="en">Organizer, union representative and other staff roles</p>
+<p class="gcd-job-tip">职位发布在 Union Jobs Clearinghouse。</p>
+<p class="gcd-job-links"><a href="https://workersunited.org/joint-boards/chicago-midwest-regional-joint-boar" target="_blank" rel="noopener">Chicago &amp; Midwest Regional Joint Board ↗</a><a href="https://unionjobs.com/location/state/Illinois" target="_blank" rel="noopener">Union Jobs Clearinghouse ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">Illinois Federation of Teachers (IFT)</h4>
+<p class="gcd-instructor" lang="en">Teachers union (AFT)</p>
+<p class="gcd-desc" lang="en">Staff positions</p>
+<p class="gcd-job-tip">招聘信息统一发布在 Union Jobs Clearinghouse。</p>
+<p class="gcd-job-links"><a href="https://www.ift-aft.org/opportunities" target="_blank" rel="noopener">IFT Opportunities ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">Arise Chicago</h4>
+<p class="gcd-instructor" lang="en">Worker center (workers' rights nonprofit)</p>
+<p class="gcd-desc" lang="en">Organizing, development and other staff roles</p>
+<p class="gcd-job-contact"><a href="mailto:jobs@arisechicago.org">jobs@arisechicago.org</a></p>
+<p class="gcd-job-links"><a href="https://www.arisechicago.org/" target="_blank" rel="noopener">arisechicago.org ↗</a></p>
+</article>
+</section>
+<section class="gcd-school" id="union-trades" role="tabpanel">
+<h2>通过工会进入行业<span class="gcd-en" lang="en">Union Pathways &amp; Apprenticeships · 4</span></h2>
+<article class="gcd-course gcd-job">
+<h4 lang="en">UNITE HERE Local 1 – Jobs at Union Properties</h4>
+<p class="gcd-instructor" lang="en">Hospitality</p>
+<p class="gcd-desc" lang="en">Hotel, restaurant and venue jobs at union-contract properties</p>
+<p class="gcd-job-links"><a href="https://www.unitehere1.org/jobs/" target="_blank" rel="noopener">Job openings at union properties ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<h4 lang="en">CFL Workforce &amp; Community Initiative</h4>
+<p class="gcd-instructor" lang="en">Workforce program of the Chicago Federation of Labor</p>
+<p class="gcd-desc" lang="en">Job placement and apprenticeship exam preparation</p>
+<p class="gcd-job-tip">每周有说明会，发邮件报名。</p>
+<p class="gcd-job-contact"><a href="mailto:info@cflinitiative.org">info@cflinitiative.org</a></p>
+<p class="gcd-job-links"><a href="https://cflinitiative.org/job-seekers/" target="_blank" rel="noopener">Job Seekers ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<p class="gcd-depts"><span class="gcd-tag">学徒 Apprenticeship</span></p>
+<h4 lang="en">IBEW Local 134 – Electrical Apprenticeship (EJATT)</h4>
+<p class="gcd-instructor" lang="en">Electricians union</p>
+<p class="gcd-desc" lang="en">Construction electrician (5 years) and communications (4 years) apprenticeships</p>
+<p class="gcd-job-tip">报名时间和费用请先电话确认。</p>
+<p class="gcd-job-contact"><a href="tel:7083891340">(708) 389-1340</a></p>
+<p class="gcd-job-addr" lang="en">IBEW-NECA Technical Institute, 6201 W. 115th St, Alsip, IL</p>
+<p class="gcd-job-links"><a href="https://ejatt.com/" target="_blank" rel="noopener">ejatt.com ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<p class="gcd-depts"><span class="gcd-tag">学徒 Apprenticeship</span></p>
+<h4 lang="en">Mid-America Carpenters Regional Council</h4>
+<p class="gcd-instructor" lang="en">Carpenters union (formerly Chicago Regional Council of Carpenters)</p>
+<p class="gcd-desc" lang="en">Four-year carpentry apprenticeship; training is free</p>
+<p class="gcd-job-tip">在线申请。</p>
+<p class="gcd-job-contact"><a href="tel:8476407373">847-640-7373</a></p>
+<p class="gcd-job-links"><a href="https://mactc.org/find-your-campus/chicago-il/" target="_blank" rel="noopener">Chicago campus ↗</a></p>
+</article>
+</section>
+<section class="gcd-school" id="arts-unions" role="tabpanel">
+<h2>艺术类工会<span class="gcd-en" lang="en">Arts &amp; Entertainment Unions · 4</span></h2>
+<article class="gcd-course gcd-job">
+<p class="gcd-depts"><span class="gcd-tag">入会 Membership</span></p>
+<h4 lang="en">IATSE Local 2</h4>
+<p class="gcd-instructor" lang="en">Stagehands union</p>
+<p class="gcd-desc" lang="en">Stage and live event technicians</p>
+<p class="gcd-job-contact"><a href="tel:3127052020">(312) 705-2020</a></p>
+<p class="gcd-job-links"><a href="https://www.iatselocal2.com/" target="_blank" rel="noopener">iatselocal2.com ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<p class="gcd-depts"><span class="gcd-tag">入会 Membership</span></p>
+<h4 lang="en">IATSE Local 476 – Studio Mechanics</h4>
+<p class="gcd-instructor" lang="en">Film &amp; TV crew union</p>
+<p class="gcd-desc" lang="en">Film and TV crew: grip, electric, sound, makeup and more</p>
+<p class="gcd-job-links"><a href="https://www.iatse476.org/" target="_blank" rel="noopener">iatse476.org ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<p class="gcd-depts"><span class="gcd-tag">入会 Membership</span></p>
+<h4 lang="en">Chicago Federation of Musicians (AFM Local 10-208)</h4>
+<p class="gcd-instructor" lang="en">Musicians union</p>
+<p class="gcd-desc" lang="en">Membership for musicians working with orchestras, opera, ballet and theaters</p>
+<p class="gcd-job-contact"><a href="tel:3127820063">312-782-0063 ext. 333</a></p>
+<p class="gcd-job-links"><a href="https://cfm10208.com/pages/joining-the-cfm" target="_blank" rel="noopener">Joining the CFM ↗</a></p>
+</article>
+<article class="gcd-course gcd-job">
+<p class="gcd-depts"><span class="gcd-tag">入会 Membership</span></p>
+<h4 lang="en">SAG-AFTRA Chicago Local</h4>
+<p class="gcd-instructor" lang="en">Performers and broadcasters union</p>
+<p class="gcd-desc" lang="en">Membership, local committees and programs</p>
+<p class="gcd-job-contact"><a href="mailto:chicago@sagaftra.org">chicago@sagaftra.org</a></p>
+<p class="gcd-job-links"><a href="https://www.sagaftra.org/chicago" target="_blank" rel="noopener">SAG-AFTRA Chicago ↗</a></p>
 </article>
 </section>
 </div>
