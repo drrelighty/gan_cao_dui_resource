@@ -289,14 +289,15 @@ body:not(.header--menu-open) .header-nav-item--active > a:not(.header-nav-folder
 </style>
 <style id="gcd-about">
 /* 关于干草堆：正文 + 白色握笔手装饰 */
-#block-387fc82d72f7945d6ab0 { height: auto !important; min-height: 100%; }
+#block-387fc82d72f7945d6ab0 { height: auto !important; min-height: 100%; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.gcd-about-flowers { display: block; width: 16%; max-width: 130px; height: auto; margin: 1.4rem auto 0 0; opacity: .92; }
 #block-387fc82d72f7945d6ab0 .gcd-about, #block-387fc82d72f7945d6ab0 .gcd-about h2, #block-387fc82d72f7945d6ab0 .gcd-about p { color: hsla(var(--white-hsl), 1); }
 .gcd-about { font-family: var(--body-font-font-family); }
-.gcd-about-art { display: block; width: 28%; max-width: 220px; height: auto; margin: 1.6rem 0 0 auto; opacity: .92; }
+.gcd-about-art { display: block; width: 28%; max-width: 220px; height: auto; margin: 0 0 1.2rem auto; opacity: .92; }
 .gcd-about h2 { font-family: var(--heading-font-font-family); font-weight: 400; font-size: 2rem; line-height: 1.25; margin: 0 0 1.6rem; }
 .gcd-about h2 .gcd-en { display: block; font-size: 1rem; opacity: .65; margin-top: .3rem; }
-.gcd-about p { font-size: 1rem; line-height: 1.95; margin: 0 0 1.2rem; text-align: justify; }
-@media screen and (max-width: 767px) { .gcd-about-art { width: 45%; } .gcd-about h2 { font-size: 1.6rem; } .gcd-about p { font-size: .95rem; } }
+.gcd-about p { font-size: 1rem; line-height: 2.2; margin: 0 0 1.2rem; text-align: justify; text-indent: 2em; }
+@media screen and (max-width: 767px) { .gcd-about-art { width: 45%; } .gcd-about-flowers { width: 28%; } .gcd-about h2 { font-size: 1.6rem; } .gcd-about p { font-size: .95rem; } }
 </style>
 </head>
 
@@ -1436,12 +1437,13 @@ body:not(.header--menu-open) .header-nav-item--active > a:not(.header-nav-folder
   
   <div class="sqs-html-content" data-sqsp-text-block-content="">
 <div class="gcd-about">
-<h2>关于干草堆<span class="gcd-en" lang="en">About Haystack</span></h2>
+<img class="gcd-about-art" src="../static/images/gcd/writers-hand-white.png" alt="" aria-hidden="true" width="1000" height="666">
+<h2>关于干草堆</h2>
 <p>1886 年 5 月 4 日，芝加哥的干草市场广场发生了一场震惊世界的爆炸案。工人们为争取八小时工作制而发出的呐喊，与随后而来的镇压，成为国际劳动节的源头。“干草堆”（Haystack）这个扎根于芝加哥的左翼华人组织，其名称便直接承袭自这段浸透着工人阶级血泪与抗争精神的历史。</p>
-<p>然而，历史的回响从未停留在过去。今天，在大洋彼岸的中国，亿万劳动者依然面临着严峻的结构性困境：“996”加班文化与变相的超长工时消磨着年轻人的生命力，外卖骑手、网约车司机等零工经济从业者被困在精密的算法里，缺乏基本的劳动保障；而在制造业与服务业底层，欠薪、工伤与缺乏独立工会发声渠道的问题依然屡见不鲜。“干草堆”拒绝将这些苦难仅仅视为遥远的新闻。</p>
+<p>然而，历史的回响从未停留在过去。今天，生活在芝加哥的华人劳工与留学生依然面临着严峻而切身的现实困境：在餐饮、零售与服务业底层，克扣工资、超时加班与缺乏法定福利的现象屡见不鲜；不断攀升的房租、交通与日常账单，让本就微薄的收入在生活成本重压下捉襟见肘；而在移民政策收紧与 ICE（美国移民及海关执法局）执法阴影的笼罩下，许多无证移民与持签证的学生工人在面临剥削时往往投鼠忌器、不敢发声。“干草堆”拒绝将这些结构性压迫仅仅视为个人的运气问题，而是立足本地，揭露资本与制度交织下在美华人社群真实的生存处境。</p>
 <p>正如干草在星火中燃烧，“干草堆”旨在唤醒被主流叙事隐去的劳动者记忆，在异乡的土地上延续跨越国界的劳工团结与反抗火种，让芝加哥深厚的左翼传统在华人社群中重新焕发生机。</p>
 <p>“干草堆”定期在芝加哥举办形式与议题皆十分多样的线下活动。成员们会深入唐人街开展实地走访，记录被忽略的社区口述史，并与当地组织合作开展唐人街劳工相关活动；也会组织专题讲座与读书分享会，探讨劳工政治、性别平权、移民权益等议题；此外，定期的纪录片放映与映后沙龙，则为参与者提供了一个直观感知中国与全球基层抗争现实的窗口。在“干草堆”，每一个关注正义的普通人都能找到同行者，在思想碰撞与社区实践中，寻找通往更公平社会的可能。</p>
-<img class="gcd-about-art" src="../static/images/gcd/writers-hand-white.png" alt="" aria-hidden="true" width="1000" height="666">
+<img class="gcd-about-flowers" src="../static/images/gcd/wildflowers-white.png" alt="" aria-hidden="true" width="474" height="744">
 </div>
 </div>
 
@@ -1458,7 +1460,7 @@ body:not(.header--menu-open) .header-nav-item--active > a:not(.header-nav-folder
       
     
 
---tweak-text-block-background-color: hsla(var(--black-hsl), 1)
+--tweak-text-block-background-color: hsla(var(--black-hsl), .82)
 ;
     box-sizing: border-box;
     height: 100%;
